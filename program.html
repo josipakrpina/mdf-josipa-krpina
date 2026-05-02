@@ -1,0 +1,734 @@
+﻿<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Program — 66. MDF Šibenik 2026</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <!-- Anti-flicker: primijeni temu prije prvog crteža -->
+  <script>!function(){var t=localStorage.getItem('mdf-theme');t&&document.documentElement.setAttribute('data-theme',t)}();</script>
+</head>
+<body>
+
+  <!-- ══ NAVIGACIJA ══════════════════════════════ -->
+  <nav class="navbar" role="navigation" aria-label="Glavna navigacija">
+    <a href="index.html" class="nav-brand">
+      🎭 MDF Šibenik
+      <span>2026</span>
+    </a>
+
+    <button class="nav-toggle" aria-label="Otvori izbornik" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Naslovnica</a></li>
+      <li><a href="program.html">Program</a></li>
+      <li><a href="izvaci.html">Izvođači</a></li>
+      <li><a href="prijava.html">Prijava</a></li>
+    </ul>
+
+    <button class="dark-toggle" aria-label="Uključi tamnu temu">
+      <span class="toggle-icon">🌙</span>
+      <span class="toggle-label">Tamno</span>
+    </button>
+  </nav>
+
+  <!-- ══ PAGE HEADER ══════════════════════════════ -->
+  <header class="page-header" role="banner">
+    <div class="breadcrumb">
+      <a href="index.html">Naslovnica</a>
+      <span>›</span> Program festivala
+    </div>
+    <h1>📅 Raspored programa</h1>
+    <p>13. lipnja – 27. lipnja 2026. · Šibenik, Hrvatska</p>
+  </header>
+
+  <!-- ══ PROGRAM ══════════════════════════════════ -->
+  <section class="program-section">
+    <div class="container">
+
+      <!-- Filter bar -->
+      <div class="filter-bar" role="search" aria-label="Filter programa">
+        <div class="filter-group">
+          <label for="filterCat">🎭 Kategorija:</label>
+          <select id="filterCat" class="filter-select" aria-label="Filtriraj po kategoriji">
+            <option value="">— Sve kategorije —</option>
+            <option value="kazaliste">🎭 Kazališni program</option>
+            <option value="glazba">🎶 Glazbeno-scenski program</option>
+            <option value="radionice">🧩 Radionice</option>
+            <option value="film">🎬 Filmski program</option>
+            <option value="knjizevnost">📖 Literarni program</option>
+            <option value="ulicni">🌍 Trgovi i ulice</option>
+            <option value="tradicija">🏺 Tradicijska kultura</option>
+          </select>
+        </div>
+
+        <div class="filter-day-btns">
+          <button class="filter-btn" data-day="13.6">13.6</button>
+          <button class="filter-btn" data-day="14.6">14.6</button>
+          <button class="filter-btn" data-day="15.6">15.6</button>
+          <button class="filter-btn" data-day="16.6">16.6</button>
+          <button class="filter-btn" data-day="17.6">17.6</button>
+          <button class="filter-btn" data-day="18.6">18.6</button>
+          <button class="filter-btn" data-day="19.6">19.6</button>
+          <button class="filter-btn" data-day="20.6">20.6</button>
+          <button class="filter-btn" data-day="21.6">21.6</button>
+          <button class="filter-btn" data-day="22.6">22.6</button>
+          <button class="filter-btn" data-day="23.6">23.6</button>
+          <button class="filter-btn" data-day="24.6">24.6</button>
+          <button class="filter-btn" data-day="25.6">25.6</button>
+          <button class="filter-btn" data-day="26.6">26.6</button>
+          <button class="filter-btn" data-day="27.6">27.6</button>
+          <button class="filter-btn" id="filterReset">Sve ↺</button>
+        </div>
+      </div>
+
+      <!-- Day banner -->
+      <div id="programDayBanner" class="program-day-banner" hidden></div>
+
+      <!-- Program list -->
+      <div class="program-list" role="list">
+
+        <!-- 13.6 Kazalište -->
+        <article class="program-item" data-day="13.6" data-category="kazaliste" role="listitem">
+          <div class="prog-icon">🎭</div>
+          <div class="prog-info">
+            <h3>Bajka o zlatnoj ribici</h3>
+            <p class="prog-desc">Kazališna predstava inspirirana klasičnom bajkom A. S. Puškina — vizualni spektakl uz živu glazbu i maštovite kostimi za svu djecu.</p>
+            <p class="prog-date">📅 13. lipnja · 19:00 · Tvrđava sv. Mihovila</p>
+            <div class="prog-tags">
+              <span class="tag tag-kazaliste">Kazalište</span>
+              <span class="tag tag-audience">Obitelji</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 13.6 Ulični -->
+        <article class="program-item" data-day="13.6" data-category="ulicni" role="listitem">
+          <div class="prog-icon">🤹</div>
+          <div class="prog-info">
+            <h3>Svečano otvaranje — ulični program</h3>
+            <p class="prog-desc">Svečano otvaranje festivala praćeno uličnim izvođačima, akrobatima i plesom — Trg Republike ispunit će se smijehom i bojama.</p>
+            <p class="prog-date">📅 13. lipnja · 17:00 · Trg Republike Hrvatske</p>
+            <div class="prog-tags">
+              <span class="tag tag-ulicni">Ulični program</span>
+              <span class="tag tag-audience">Besplatno</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- ═══ 14. lipnja ═══ -->
+        <article class="program-item" data-day="14.6" data-category="kazaliste" role="listitem">
+          <div class="prog-icon">🎭</div>
+          <div class="prog-info">
+            <h3>Kazališne predstave za djecu</h3>
+            <p class="prog-desc">Domaće i strane kazališne trupe donose interaktivne predstave prilagođene predškolcima i školarcima — humor, mašta i pouke u jednom.</p>
+            <p class="prog-date">📅 14. lipnja · 11:00 i 18:00 · Tvrđava sv. Mihovila</p>
+            <div class="prog-tags">
+              <span class="tag tag-kazaliste">Kazalište</span>
+              <span class="tag tag-audience">Djeca · Obitelji</span>
+            </div>
+          </div>
+        </article>
+        <article class="program-item" data-day="14.6" data-category="radionice" role="listitem">
+          <div class="prog-icon">🎨</div>
+          <div class="prog-info">
+            <h3>Kreativne likovne i scenske radionice</h3>
+            <p class="prog-desc">Paralelne radionice likovnog i scenskog izražavanja — djeca crtaju, pjevaju i improviziraju uz vodstvo profesionalnih pedagoga.</p>
+            <p class="prog-date">📅 14. lipnja · 10:00 – 13:00 · Dom kulture Šibenik</p>
+            <div class="prog-tags">
+              <span class="tag tag-radionice">Radionica</span>
+              <span class="tag tag-audience">Svi uzrasti</span>
+            </div>
+          </div>
+        </article>
+        <article class="program-item" data-day="14.6" data-category="ulicni" role="listitem">
+          <div class="prog-icon">🎶</div>
+          <div class="prog-info">
+            <h3>Ulični glazbeni program</h3>
+            <p class="prog-desc">Mladi glazbenici iz različitih zemalja sviraju na šibenskim ulicama — mini koncerti na svakom uglu Staroga grada.</p>
+            <p class="prog-date">📅 14. lipnja · 16:00 – 20:00 · Ulice Staroga grada</p>
+            <div class="prog-tags">
+              <span class="tag tag-ulicni">Ulični program</span>
+              <span class="tag tag-audience">Besplatno</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- ═══ 15. lipnja ═══ -->
+        <article class="program-item" data-day="15.6" data-category="knjizevnost" role="listitem">
+          <div class="prog-icon">📖</div>
+          <div class="prog-info">
+            <h3>Literarni program — priče i čitanja</h3>
+            <p class="prog-desc">Kratke priče za djecu na otvorenom, čitanje naglas i uvod u kreativno pisanje — potiče ljubav prema knjigama i riječima.</p>
+            <p class="prog-date">📅 15. lipnja · 10:00 · Trg Pavla Šubića</p>
+            <div class="prog-tags">
+              <span class="tag tag-knjizevnost">Književnost</span>
+              <span class="tag tag-audience">Besplatno</span>
+            </div>
+          </div>
+        </article>
+        <article class="program-item" data-day="15.6" data-category="kazaliste" role="listitem">
+          <div class="prog-icon">🎭</div>
+          <div class="prog-info">
+            <h3>Dječje kazališne predstave</h3>
+            <p class="prog-desc">Program dječjih kazališnih grupa — mladi glumci izvode kraće scenske komade koje su sami osmislili uz pomoć stručnih mentora.</p>
+            <p class="prog-date">📅 15. lipnja · 18:00 · Kazalište Šibenik</p>
+            <div class="prog-tags">
+              <span class="tag tag-kazaliste">Kazalište</span>
+              <span class="tag tag-audience">Svi uzrasti</span>
+            </div>
+          </div>
+        </article>
+        <article class="program-item" data-day="15.6" data-category="radionice" role="listitem">
+          <div class="prog-icon">🎨</div>
+          <div class="prog-info">
+            <h3>Crtežarije — radionica crtanja</h3>
+            <p class="prog-desc">Interaktivna radionica kreativnog crtanja i likovnog izražavanja za djecu od 5 do 14 godina pod vodstvom profesionalnih likovnih umjetnika.</p>
+            <p class="prog-date">📅 15. lipnja · 10:00 – 12:00 · Galerija Šibenik</p>
+            <div class="prog-tags">
+              <span class="tag tag-radionice">Radionica</span>
+              <span class="tag tag-audience">Djeca 5–14 god.</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- ═══ 16. lipnja ═══ -->
+        <article class="program-item" data-day="16.6" data-category="film" role="listitem">
+          <div class="prog-icon">🎬</div>
+          <div class="prog-info">
+            <h3>Filmski program za djecu</h3>
+            <p class="prog-desc">Kratki animirani filmovi i dokumentarci iz zemalja sudionica — projekcije u ugodnoj dvorani praćene razigranim razgovorom s djecom.</p>
+            <p class="prog-date">📅 16. lipnja · 10:30 · Kino Šibenik</p>
+            <div class="prog-tags">
+              <span class="tag tag-film">Film</span>
+              <span class="tag tag-audience">Djeca 5+</span>
+            </div>
+          </div>
+        </article>
+        <article class="program-item" data-day="16.6" data-category="glazba" role="listitem">
+          <div class="prog-icon">🎶</div>
+          <div class="prog-info">
+            <h3>Glazbeni nastupi ansambala</h3>
+            <p class="prog-desc">Dječji zborovi i ansambli iz Europe i šire regije nastupaju na šibenskoj Rivi — besplatan ulaz za sve posjetitelje.</p>
+            <p class="prog-date">📅 16. lipnja · 20:00 · Riva Šibenik</p>
+            <div class="prog-tags">
+              <span class="tag tag-glazba">Glazba</span>
+              <span class="tag tag-audience">Besplatno</span>
+            </div>
+          </div>
+        </article>
+        <article class="program-item" data-day="16.6" data-category="radionice" role="listitem">
+          <div class="prog-icon">✏️</div>
+          <div class="prog-info">
+            <h3>Radionice kreativnog izražavanja</h3>
+            <p class="prog-desc">Djeca uz igru i pokret otkrivaju vlastiti kreativni potencijal — plijen, glina, boja i zvuk u jednom poetičnom prostoru.</p>
+            <p class="prog-date">📅 16. lipnja · 14:00 – 16:30 · Dom kulture Šibenik</p>
+            <div class="prog-tags">
+              <span class="tag tag-radionice">Radionica</span>
+              <span class="tag tag-audience">Djeca 6–12</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- ═══ 17. lipnja ═══ -->
+        <article class="program-item" data-day="17.6" data-category="kazaliste" role="listitem">
+          <div class="prog-icon">🎭</div>
+          <div class="prog-info">
+            <h3>Kazališni program na otvorenom</h3>
+            <p class="prog-desc">Vanjske pozornice na gradskim trgovima — suvremene izvedbe adaptiranih bajki i avanturističkih priča za djecu i obitelji.</p>
+            <p class="prog-date">📅 17. lipnja · 19:00 · Trg Republike Hrvatske</p>
+            <div class="prog-tags">
+              <span class="tag tag-kazaliste">Kazalište</span>
+              <span class="tag tag-audience">Obitelji</span>
+            </div>
+          </div>
+        </article>
+        <article class="program-item" data-day="17.6" data-category="radionice" role="listitem">
+          <div class="prog-icon">🖌️</div>
+          <div class="prog-info">
+            <h3>Likovne i edukativne radionice</h3>
+            <p class="prog-desc">Radionica portreta i autoportreta — djeca crtaju sebe i prijatelje, a rezultati se izlažu na improviziranoj galeriji u Starom gradu.</p>
+            <p class="prog-date">📅 17. lipnja · 10:00 – 13:00 · Galerija Šibenik</p>
+            <div class="prog-tags">
+              <span class="tag tag-radionice">Radionica</span>
+              <span class="tag tag-audience">Djeca 7–15</span>
+            </div>
+          </div>
+        </article>
+        <article class="program-item" data-day="17.6" data-category="ulicni" role="listitem">
+          <div class="prog-icon">🌆</div>
+          <div class="prog-info">
+            <h3>Program „trgovi i ulice“ — večernj a tura</h3>
+            <p class="prog-desc">Ulice i trgovi povijesnog Staroga grada oživljavaju uličnim izvođačima, glazbenicima i plesačima — spontan i besplatan festival u festivalu.</p>
+            <p class="prog-date">📅 17. lipnja · 18:00 – 22:00 · Ulice i trgovi Staroga grada</p>
+            <div class="prog-tags">
+              <span class="tag tag-ulicni">Trgovi i ulice</span>
+              <span class="tag tag-audience">Besplatno</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- ═══ 18. lipnja ═══ -->
+        <article class="program-item" data-day="18.6" data-category="glazba" role="listitem">
+          <div class="prog-icon">🎶</div>
+          <div class="prog-info">
+            <h3>Glazbeno-scenski program</h3>
+            <p class="prog-desc">Večernji glazbeno-scenski nastupi s plesnim i vokalnim elementima — mješoviti program koji spaja tradiciju i suvremene izričaje.</p>
+            <p class="prog-date">📅 18. lipnja · 20:00 · Kazalište Šibenik</p>
+            <div class="prog-tags">
+              <span class="tag tag-glazba">Glazba</span>
+              <span class="tag tag-audience">Svi uzrasti</span>
+            </div>
+          </div>
+        </article>
+        <article class="program-item" data-day="18.6" data-category="knjizevnost" role="listitem">
+          <div class="prog-icon">📚</div>
+          <div class="prog-info">
+            <h3>Literarne aktivnosti za djecu</h3>
+            <p class="prog-desc">Igraonice riječima, poetske radionice i zajednička izmišljanja priča — djeca postaju autori vlastitih mini-knjiga.</p>
+            <p class="prog-date">📅 18. lipnja · 11:00 – 13:00 · Gradska knjižnica Šibenik</p>
+            <div class="prog-tags">
+              <span class="tag tag-knjizevnost">Književnost</span>
+              <span class="tag tag-audience">Djeca 8–14</span>
+            </div>
+          </div>
+        </article>
+        <article class="program-item" data-day="18.6" data-category="ulicni" role="listitem">
+          <div class="prog-icon">🎪</div>
+          <div class="prog-info">
+            <h3>Ulična kazališna predstava — Klauni</h3>
+            <p class="prog-desc">Međunarodna klaunska trupa iz Italije oživljava Stari grad Šibenika komičnim scenama, akrobacijama i interakcijom s publikom.</p>
+            <p class="prog-date">📅 18. lipnja · 18:00 · Ulice Staroga grada</p>
+            <div class="prog-tags">
+              <span class="tag tag-ulicni">Ulični program</span>
+              <span class="tag tag-audience">Besplatno</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- ═══ 19. lipnja ═══ -->
+        <article class="program-item" data-day="19.6" data-category="kazaliste" role="listitem">
+          <div class="prog-icon">🎭</div>
+          <div class="prog-info">
+            <h3>Kazališne izvedbe — gostujuće trupe</h3>
+            <p class="prog-desc">Gostujuće kazališne trupe iz Mađarske i Slovačke donose predstave u kojima se jezik zamjenjuje pokretom i glazbom — razumljivo svim kulturama.</p>
+            <p class="prog-date">📅 19. lipnja · 18:30 · Tvrđava sv. Mihovila</p>
+            <div class="prog-tags">
+              <span class="tag tag-kazaliste">Kazalište</span>
+              <span class="tag tag-audience">Djeca · Obitelji</span>
+            </div>
+          </div>
+        </article>
+        <article class="program-item" data-day="19.6" data-category="film" role="listitem">
+          <div class="prog-icon">🎬</div>
+          <div class="prog-info">
+            <h3>Filmske projekcije — animirani program</h3>
+            <p class="prog-desc">Curirani program kratkih animiranih filmova za djecu — selekcija s međunarodnih festigvala dječjeg filma uz uvod kustosa.</p>
+            <p class="prog-date">📅 19. lipnja · 15:00 · Kino Šibenik</p>
+            <div class="prog-tags">
+              <span class="tag tag-film">Film</span>
+              <span class="tag tag-audience">Djeca 4–10</span>
+            </div>
+          </div>
+        </article>
+        <article class="program-item" data-day="19.6" data-category="radionice" role="listitem">
+          <div class="prog-icon">🧸</div>
+          <div class="prog-info">
+            <h3>Radionica izrade papirnatih lutki</h3>
+            <p class="prog-desc">Djeca izrađuju vlastite lutke od papira i prirodnih materijala te odigravaju kratke improvizacijske scene — mašti nema granica!</p>
+            <p class="prog-date">📅 19. lipnja · 10:00 – 13:00 · Dom kulture Šibenik</p>
+            <div class="prog-tags">
+              <span class="tag tag-radionice">Radionica</span>
+              <span class="tag tag-audience">Djeca 4–10 god.</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- ═══ 20. lipnja ═══ -->
+        <article class="program-item" data-day="20.6" data-category="glazba" role="listitem">
+          <div class="prog-icon">🎶</div>
+          <div class="prog-info">
+            <h3>Glazbeni program na otvorenom</h3>
+            <p class="prog-desc">Poslijepodnevni koncerti na Placu — mladi glazbenici iz festivala sviraju uličnu glazbu na sjeni šibenskih murala.</p>
+            <p class="prog-date">📅 20. lipnja · 16:00 · Plac, Šibenik</p>
+            <div class="prog-tags">
+              <span class="tag tag-glazba">Glazba</span>
+              <span class="tag tag-audience">Besplatno</span>
+            </div>
+          </div>
+        </article>
+        <article class="program-item" data-day="20.6" data-category="kazaliste" role="listitem">
+          <div class="prog-icon">🩰</div>
+          <div class="prog-info">
+            <h3>Plesna predstava — Četiri godišnja doba</h3>
+            <p class="prog-desc">Vizualni spektakl koji plesnom formom prikazuje smjenu godišnjih doba — izvodi Plesni studio Zagreb u koprodukciji s europskim partnerima.</p>
+            <p class="prog-date">📅 20. lipnja · 20:30 · Kazalište Šibenik</p>
+            <div class="prog-tags">
+              <span class="tag tag-kazaliste">Kazalište / Ples</span>
+              <span class="tag tag-audience">Obitelji</span>
+            </div>
+          </div>
+        </article>
+        <article class="program-item" data-day="20.6" data-category="radionice" role="listitem">
+          <div class="prog-icon">🏺</div>
+          <div class="prog-info">
+            <h3>Radionica keramike za djecu</h3>
+            <p class="prog-desc">Hands-on radionica oblikovanja gline — svako dijete izrađuje vlastiti suvenir festivala koji može ponijeti kući.</p>
+            <p class="prog-date">📅 20. lipnja · 10:00 – 12:30 · Muzej grada Šibenika</p>
+            <div class="prog-tags">
+              <span class="tag tag-radionice">Radionica</span>
+              <span class="tag tag-audience">Djeca 5–12</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- ═══ 21. lipnja ═══ -->
+        <article class="program-item" data-day="21.6" data-category="knjizevnost" role="listitem">
+          <div class="prog-icon">📖</div>
+          <div class="prog-info">
+            <h3>Literarni program</h3>
+            <p class="prog-desc">Susret s književnicima za djecu — autori čitaju ulomke, govore o inspiraciji i zajedno s djecom osmišljavaju nastavak priče.</p>
+            <p class="prog-date">📅 21. lipnja · 11:00 · Gradska knjižnica Šibenik</p>
+            <div class="prog-tags">
+              <span class="tag tag-knjizevnost">Književnost</span>
+              <span class="tag tag-audience">Djeca · Mladi</span>
+            </div>
+          </div>
+        </article>
+        <article class="program-item" data-day="21.6" data-category="kazaliste" role="listitem">
+          <div class="prog-icon">🎭</div>
+          <div class="prog-info">
+            <h3>Kazalište za djecu — poslijepodnevne izvedbe</h3>
+            <p class="prog-desc">Reprize najpopularnijih predstava prvog tjedna festivala — posljednja šansa za djecu koja su propustila premijerne izvedbe.</p>
+            <p class="prog-date">📅 21. lipnja · 16:00 i 18:30 · Tvrđava sv. Mihovila</p>
+            <div class="prog-tags">
+              <span class="tag tag-kazaliste">Kazalište</span>
+              <span class="tag tag-audience">Djeca · Obitelji</span>
+            </div>
+          </div>
+        </article>
+        <article class="program-item" data-day="21.6" data-category="tradicija" role="listitem">
+          <div class="prog-icon">🥁</div>
+          <div class="prog-info">
+            <h3>Folklorna glazbena večer</h3>
+            <p class="prog-desc">Večer tradicijske glazbe i plesa sudionika iz cijelog svijeta — glazbeni susret kultura na šibenskom Tvrđavnom trgu uz more.</p>
+            <p class="prog-date">📅 21. lipnja · 21:00 · Tvrđava Barone</p>
+            <div class="prog-tags">
+              <span class="tag tag-tradicija">Tradicijska kultura</span>
+              <span class="tag tag-audience">Svi dobrodošli</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- ═══ 22. lipnja ═══ -->
+        <article class="program-item" data-day="22.6" data-category="film" role="listitem">
+          <div class="prog-icon">🎬</div>
+          <div class="prog-info">
+            <h3>Filmski program</h3>
+            <p class="prog-desc">Nastavak međunarodnog filmskog programa — dugometražni animirani filmovi s titlovima i radionice filmske pismenosti za školarce.</p>
+            <p class="prog-date">📅 22. lipnja · 10:00 i 15:00 · Kino Šibenik</p>
+            <div class="prog-tags">
+              <span class="tag tag-film">Film</span>
+              <span class="tag tag-audience">Djeca 8+</span>
+            </div>
+          </div>
+        </article>
+        <article class="program-item" data-day="22.6" data-category="knjizevnost" role="listitem">
+          <div class="prog-icon">📚</div>
+          <div class="prog-info">
+            <h3>Sajam dječje knjige</h3>
+            <p class="prog-desc">Predstavljanje i prodaja dječjih knjiga domaćih i stranih nakladnika — susreti s autorima, ilustratorima i čitanje odlomaka.</p>
+            <p class="prog-date">📅 22. lipnja · 10:00 – 18:00 · Gradska knjižnica Šibenik</p>
+            <div class="prog-tags">
+              <span class="tag tag-knjizevnost">Književnost</span>
+              <span class="tag tag-audience">Obitelji · Djeca</span>
+            </div>
+          </div>
+        </article>
+        <article class="program-item" data-day="22.6" data-category="ulicni" role="listitem">
+          <div class="prog-icon">🏙️</div>
+          <div class="prog-info">
+            <h3>Ulični program — žongleri i mađioničari</h3>
+            <p class="prog-desc">Žongleri i mađioničari s Festivala uličnih umjetnosti oduševljavaju djecu i odrasle na šibenskim ulicama svaki sat.</p>
+            <p class="prog-date">📅 22. lipnja · 16:00 – 21:00 · Ulice Staroga grada</p>
+            <div class="prog-tags">
+              <span class="tag tag-ulicni">Ulični program</span>
+              <span class="tag tag-audience">Besplatno</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- ═══ 23. lipnja ═══ -->
+        <article class="program-item" data-day="23.6" data-category="kazaliste" role="listitem">
+          <div class="prog-icon">🎭</div>
+          <div class="prog-info">
+            <h3>Kazališni program — popodnevne izvedbe</h3>
+            <p class="prog-desc">Nova serija kazališnih izvedbi s naglasomna na tradicijskim temama — bajke, mitovi i legende Mediterana u suvremenoj interpretaciji.</p>
+            <p class="prog-date">📅 23. lipnja · 17:00 · Tvrđava sv. Mihovila</p>
+            <div class="prog-tags">
+              <span class="tag tag-kazaliste">Kazalište</span>
+              <span class="tag tag-audience">Djeca · Obitelji</span>
+            </div>
+          </div>
+        </article>
+        <article class="program-item" data-day="23.6" data-category="tradicija" role="listitem">
+          <div class="prog-icon">🏺</div>
+          <div class="prog-info">
+            <h3>Radionica tradicijskih zanata</h3>
+            <p class="prog-desc">Djeca i odrasli uče vještine starih zanata — tkanje, lončarstvo i rezbarenje drva u radionicama dalmatinskih majstora tradicije.</p>
+            <p class="prog-date">📅 23. lipnja · 09:00 – 12:00 · Muzej grada Šibenika</p>
+            <div class="prog-tags">
+              <span class="tag tag-tradicija">Tradicijska kultura</span>
+              <span class="tag tag-audience">Svi uzrasti</span>
+            </div>
+          </div>
+        </article>
+        <article class="program-item" data-day="23.6" data-category="radionice" role="listitem">
+          <div class="prog-icon">🎨</div>
+          <div class="prog-info">
+            <h3>Kreativni sadržaji — kolaž i mozaik</h3>
+            <p class="prog-desc">Djeca uz vodstvo mentora izrađuju kolaže i mozaike inspirirane morskim motivima — izložba radova postavlja se u Galeriji Šibenik.</p>
+            <p class="prog-date">📅 23. lipnja · 14:00 – 17:00 · Galerija Šibenik</p>
+            <div class="prog-tags">
+              <span class="tag tag-radionice">Radionica</span>
+              <span class="tag tag-audience">Djeca 7–14</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- ═══ 24. lipnja ═══ -->
+        <article class="program-item" data-day="24.6" data-category="glazba" role="listitem">
+          <div class="prog-icon">🎶</div>
+          <div class="prog-info">
+            <h3>Glazbeno-scenski program</h3>
+            <p class="prog-desc">Složenu glazbeno-scenski program u kojemu se spajaju kor, solistički nastupi i plesni interludi — zajednički projekt sudionika iz 10 zemalja.</p>
+            <p class="prog-date">📅 24. lipnja · 20:00 · Kazalište Šibenik</p>
+            <div class="prog-tags">
+              <span class="tag tag-glazba">Glazba</span>
+              <span class="tag tag-audience">Svi uzrasti</span>
+            </div>
+          </div>
+        </article>
+        <article class="program-item" data-day="24.6" data-category="knjizevnost" role="listitem">
+          <div class="prog-icon">📖</div>
+          <div class="prog-info">
+            <h3>Literarni program — bajke uz more</h3>
+            <p class="prog-desc">Čitanje bajki uz šibensku rilu uz zalazak sunca — posebno osmišljeno iskustvo koje spaja prirodu, priču i dječju maštu.</p>
+            <p class="prog-date">📅 24. lipnja · 19:00 · Riva Šibenik</p>
+            <div class="prog-tags">
+              <span class="tag tag-knjizevnost">Književnost</span>
+              <span class="tag tag-audience">Besplatno</span>
+            </div>
+          </div>
+        </article>
+        <article class="program-item" data-day="24.6" data-category="ulicni" role="listitem">
+          <div class="prog-icon">🎤</div>
+          <div class="prog-info">
+            <h3>Filmske projekcije — poslijepodnevni program</h3>
+            <p class="prog-desc">Posebni program kratkih filmova koje su snimila djeca na prethodnim radionicama festivala — premijera malih filmskih autora.</p>
+            <p class="prog-date">📅 24. lipnja · 15:00 · Kino Šibenik</p>
+            <div class="prog-tags">
+              <span class="tag tag-film">Film</span>
+              <span class="tag tag-audience">Djeca 8+</span>
+            </div>
+          </div>
+        </article>
+        <article class="program-item" data-day="24.6" data-category="ulicni" role="listitem">
+          <div class="prog-icon">🎤</div>
+          <div class="prog-info">
+            <h3>Otvoreni mikrofon za mlade</h3>
+            <p class="prog-desc">Mladi izvođači imaju šansu nastupiti pred publikom — glazba, pjesme, spoken word i akrobacije na gradskom trgu.</p>
+            <p class="prog-date">📅 24. lipnja · 17:00 · Trg Republike Hrvatske</p>
+            <div class="prog-tags">
+              <span class="tag tag-ulicni">Ulični program</span>
+              <span class="tag tag-audience">Mladi 10–18</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- ═══ 25. lipnja ═══ -->
+        <article class="program-item" data-day="25.6" data-category="kazaliste" role="listitem">
+          <div class="prog-icon">🪆</div>
+          <div class="prog-info">
+            <h3>International Puppet Theatre</h3>
+            <p class="prog-desc">Međunarodni festival kazališta lutaka — renomirane trupe iz Češke, Španjolske i Japana donose tradiciju lutkarstva u suvremenom ruhu.</p>
+            <p class="prog-date">📅 25. lipnja · 19:30 · Tvrđava sv. Mihovila</p>
+            <div class="prog-tags">
+              <span class="tag tag-kazaliste">Kazalište lutaka</span>
+              <span class="tag tag-audience">Djeca · Obitelji</span>
+            </div>
+          </div>
+        </article>
+        <article class="program-item" data-day="25.6" data-category="radionice" role="listitem">
+          <div class="prog-icon">🎨</div>
+          <div class="prog-info">
+            <h3>Likovne radionice — završni dan</h3>
+            <p class="prog-desc">Posljednje likovne radionice festivala — postavljanje zajedničke izložbe dječjih radova nastalih tijekom dva tjedna festivala.</p>
+            <p class="prog-date">📅 25. lipnja · 10:00 – 14:00 · Galerija Šibenik</p>
+            <div class="prog-tags">
+              <span class="tag tag-radionice">Radionica</span>
+              <span class="tag tag-audience">Djeca · Obitelji</span>
+            </div>
+          </div>
+        </article>
+        <article class="program-item" data-day="25.6" data-category="ulicni" role="listitem">
+          <div class="prog-icon">🏙️</div>
+          <div class="prog-info">
+            <h3>Program na trgovima — predvečernji</h3>
+            <p class="prog-desc">Ulični nastupi na svim šibenskim trgovima — žongleri, glazbenici, glumci i mađioničari u finalnoj turi kroz grad.</p>
+            <p class="prog-date">📅 25. lipnja · 17:00 · Svi gradski trgovi</p>
+            <div class="prog-tags">
+              <span class="tag tag-ulicni">Ulični program</span>
+              <span class="tag tag-audience">Besplatno</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- ═══ 26. lipnja ═══ -->
+        <article class="program-item" data-day="26.6" data-category="glazba" role="listitem">
+          <div class="prog-icon">🎶</div>
+          <div class="prog-info">
+            <h3>Glazbeni završni nastupi</h3>
+            <p class="prog-desc">Predzavršni glazbeni program — zajednički nastup svih zborova i ansambala koji su sudjelovali u festivalu ove godine.</p>
+            <p class="prog-date">📅 26. lipnja · 20:30 · Kazalište Šibenik</p>
+            <div class="prog-tags">
+              <span class="tag tag-glazba">Glazba</span>
+              <span class="tag tag-audience">Svi uzrasti</span>
+            </div>
+          </div>
+        </article>
+        <article class="program-item" data-day="26.6" data-category="radionice" role="listitem">
+          <div class="prog-icon">🧩</div>
+          <div class="prog-info">
+            <h3>Radionički program — mini izložba</h3>
+            <p class="prog-desc">Otvaranje male izložbe radova nastalih u radionicama festivala — keramika, likovni radovi, lutke i kolaži od 40+ radionica.</p>
+            <p class="prog-date">📅 26. lipnja · 11:00 · Muzej grada Šibenika</p>
+            <div class="prog-tags">
+              <span class="tag tag-radionice">Izložba</span>
+              <span class="tag tag-audience">Obitelji</span>
+            </div>
+          </div>
+        </article>
+        <article class="program-item" data-day="26.6" data-category="kazaliste" role="listitem">
+          <div class="prog-icon">🎡</div>
+          <div class="prog-info">
+            <h3>Kazališne izvedbe — predzavršni program</h3>
+            <p class="prog-desc">Posebne kazališne izvedbe u predzavršnom danu festivala — reprize omiljenih predstava i kratke improvizacije uz sudjelovanje publike.</p>
+            <p class="prog-date">📅 26. lipnja · 17:00 · Tvrđava sv. Mihovila</p>
+            <div class="prog-tags">
+              <span class="tag tag-kazaliste">Kazalište</span>
+              <span class="tag tag-audience">Obitelji</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- ═══ 27. lipnja ═══ -->
+        <article class="program-item" data-day="27.6" data-category="ulicni" role="listitem">
+          <div class="prog-icon">🎉</div>
+          <div class="prog-info">
+            <h3>Završnica festivala — svečana parada</h3>
+            <p class="prog-desc">Svečana parada sudionika kroz Stari grad — svi izvođači zajedno prolaze ulicama uz glazbu, zastave i confetti.</p>
+            <p class="prog-date">📅 27. lipnja · 15:00 · Stari grad Šibenik</p>
+            <div class="prog-tags">
+              <span class="tag tag-ulicni">Ulični program</span>
+              <span class="tag tag-audience">Besplatno</span>
+            </div>
+          </div>
+        </article>
+        <article class="program-item" data-day="27.6" data-category="glazba" role="listitem">
+          <div class="prog-icon">🎆</div>
+          <div class="prog-info">
+            <h3>Završni svečani koncert</h3>
+            <p class="prog-desc">Veliki završni spektakl 66. MDF-a — svi sudionici festivala zajedno na pozornici, glazba, ples i vatromet nad šibenskim lukama.</p>
+            <p class="prog-date">📅 27. lipnja · 21:00 · Tvrđava Barone</p>
+            <div class="prog-tags">
+              <span class="tag tag-glazba">Glazba</span>
+              <span class="tag tag-audience">Svi dobrodošli</span>
+            </div>
+          </div>
+        </article>
+        <article class="program-item" data-day="27.6" data-category="kazaliste" role="listitem">
+          <div class="prog-icon">🎊</div>
+          <div class="prog-info">
+            <h3>Zajednički scenski događaj — finale</h3>
+            <p class="prog-desc">Svi kasališni sudionici na jednoj pozornici u kratkim reprize-scenama — emotivan oproštaj koji podsjeća zašto festival postoji.</p>
+            <p class="prog-date">📅 27. lipnja · 18:00 · Tvrđava sv. Mihovila</p>
+            <div class="prog-tags">
+              <span class="tag tag-kazaliste">Kazalište</span>
+              <span class="tag tag-audience">Svi dobrodošli</span>
+            </div>
+          </div>
+        </article>
+
+      </div><!-- /program-list -->
+
+      <!-- No results message -->
+      <div class="no-results" role="status" aria-live="polite">
+        <div class="no-results-icon">🔍</div>
+        <p>Nema programa koji odgovara odabranom filtru.</p>
+        <p><small>Pokušaj drugačiju kombinaciju datuma i kategorije.</small></p>
+      </div>
+
+    </div><!-- /container -->
+  </section>
+
+  <!-- ══ CTA ══════════════════════════════════════ -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>Prisustvuj festivalu!</h2>
+      <p>Prijave za izvođače, medije i akreditirane posjetitelje su otvorene.</p>
+      <a href="prijava.html" class="btn btn-primary">✍️ Prijavi se sada</a>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ════════════════════════════════════ -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <span class="footer-brand">🎭 MDF Šibenik 2026</span>
+          <p>66. Međunarodni dječji festival Šibenik — kulturno-umjetnička manifestacija posvećena djeci i kreativnosti od 1958. godine.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Brze veze</h4>
+          <ul>
+            <li><a href="index.html">Naslovnica</a></li>
+            <li><a href="program.html">Program festivala</a></li>
+            <li><a href="izvaci.html">Izvođači</a></li>
+            <li><a href="prijava.html">Prijava / akreditacija</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Kontakt</h4>
+          <ul>
+            <li><a href="mailto:info@mdf.hr">info@mdf.hr</a></li>
+            <li><a href="tel:+38501234567">+385 01 234 567</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Kategorije</h4>
+          <ul>
+            <li><a href="#">Kazalište</a></li>
+            <li><a href="#">Glazba</a></li>
+            <li><a href="#">Radionice</a></li>
+            <li><a href="#">Film · Književnost</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Međunarodni dječji festival Šibenik. Sva prava pridržana.</p>
+        <p style="margin-top:.4rem; font-size:.8rem; opacity:.7;">Izrađeno za potrebe kolegija <em>Web tehnologije i analitika</em>, UNIZD 2025./2026.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
