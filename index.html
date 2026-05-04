@@ -1,458 +1,68 @@
 ﻿<!DOCTYPE html>
 <html lang="hr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
   <title>66. Međunarodni dječji festival Šibenik 2026</title>
-  <link rel="stylesheet" href="css/style.css" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
-  <!-- Leaflet CSS (OpenStreetMap — besplatno, bez API ključa) -->
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-  <!-- Anti-flicker: primijeni temu prije prvog crteža -->
-  <script>!function(){var t=localStorage.getItem('mdf-theme');t&&document.documentElement.setAttribute('data-theme',t)}();</script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-X8BQEKJ3CM"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-X8BQEKJ3CM');</script>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 </head>
 <body>
-
-  <!-- ══ NAVIGACIJA ══════════════════════════════ -->
   <nav class="navbar" role="navigation" aria-label="Glavna navigacija">
-    <a href="index.html" class="nav-brand">
-      🎭 MDF Šibenik
-      <span>2026</span>
-    </a>
-
-    <button class="nav-toggle" aria-label="Otvori izbornik" aria-expanded="false">
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
-
-    <ul class="nav-links">
-      <li><a href="index.html">Naslovnica</a></li>
-      <li><a href="program.html">Program</a></li>
-      <li><a href="izvaci.html">Izvođači</a></li>
-      <li><a href="prijava.html">Prijava</a></li>
-    </ul>
-
-    <button class="dark-toggle" aria-label="Uključi tamnu temu">
-      <span class="toggle-icon">🌙</span>
-      <span class="toggle-label">Tamno</span>
-    </button>
+    <a href="index.html" class="nav-brand">🎭 MDF Šibenik <span>2026</span></a>
+    <button class="nav-toggle" aria-label="Otvori izbornik" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul class="nav-links"><li><a href="index.html">Naslovnica</a></li><li><a href="program.html">Program</a></li><li><a href="izvaci.html">Izvođači</a></li><li><a href="prijava.html">Prijava</a></li></ul>
   </nav>
-
-  <!-- ══ HERO ════════════════════════════════════ -->
   <header class="hero" role="banner">
     <div class="hero-badge">🏆 66. Međunarodni festival</div>
-
-    <h1>
-      Međunarodni dječji<br>
-      festival <em>Šibenik</em>
-    </h1>
-
-    <p class="hero-sub">
-      Najveća kulturno-umjetnička manifestacija posvećena djeci i kreativnosti
-      — glazba, kazalište, radionice i ulični program diljem grada.
-    </p>
-
-    <div class="hero-meta">
-      <div class="hero-meta-item">📅 13. lipnja – 27. lipnja 2026.</div>
-      <div class="hero-meta-item">📍 Šibenik, Hrvatska</div>
-    </div>
-
-    <div class="hero-buttons">
-      <a href="program.html" class="btn btn-primary">📅 Pogledaj program</a>
-      <a href="prijava.html" class="btn btn-outline">✍️ Prijavi se</a>
-    </div>
+    <h1>Međunarodni dječji<br>festival <em>Šibenik</em></h1>
+    <p class="hero-sub">Najveća kulturno-umjetnička manifestacija posvećena djeci i kreativnosti — glazba, kazalište, radionice i ulični program diljem grada.</p>
+    <div class="hero-meta"><div class="hero-meta-item">📅 13. lipnja – 27. lipnja 2026.</div><div class="hero-meta-item">📍 Šibenik, Hrvatska</div></div>
+    <div class="hero-buttons"><a href="program.html" class="btn btn-primary">📅 Pogledaj program</a><a href="prijava.html" class="btn btn-outline">✍️ Prijavi se</a></div>
   </header>
-
-  <!-- ══ STATISTIKE ══════════════════════════════ -->
-  <section class="stats-section">
-    <div class="container">
-      <div class="stats-grid">
-        <div class="stat-item">
-          <h3>
-            <span class="counter" data-target="200" data-suffix="+">200+</span>
-          </h3>
-          <p>programa i događanja</p>
-        </div>
-        <div class="stat-item">
-          <h3>
-            <span class="counter" data-target="50" data-suffix="+">50+</span>
-          </h3>
-          <p>kreativnih radionica</p>
-        </div>
-        <div class="stat-item">
-          <h3>
-            <span class="counter" data-target="30" data-suffix="+">30+</span>
-          </h3>
-          <p>zemalja sudionica</p>
-        </div>
-        <div class="stat-item">
-          <h3>
-            <span class="counter" data-target="66" data-suffix=".">66.</span>
-          </h3>
-          <p>izdanje po redu</p>
-        </div>
-      </div>
+  <section class="stats-section"><div class="container"><div class="stats-grid">
+    <div class="stat-item"><h3><span class="counter" data-target="200" data-suffix="+">200+</span></h3><p>programa i događanja</p></div>
+    <div class="stat-item"><h3><span class="counter" data-target="50" data-suffix="+">50+</span></h3><p>kreativnih radionica</p></div>
+    <div class="stat-item"><h3><span class="counter" data-target="30" data-suffix="+">30+</span></h3><p>zemalja sudionica</p></div>
+    <div class="stat-item"><h3><span class="counter" data-target="66" data-suffix=".">66.</span></h3><p>izdanje po redu</p></div>
+  </div></div></section>
+  <section class="about-section"><div class="container"><div class="about-grid">
+    <div class="about-visual"><img src="img/about.jpg" alt="Djeca i izvođači na festivalu Šibenik"></div>
+    <div class="about-content">
+      <div class="section-tag">O festivalu</div><h2>Tradicija, umjetnost i dječja radost</h2>
+      <p>Međunarodni dječji festival u Šibeniku jedinstvena je kulturno-umjetnička manifestacija posvećena djeci. Festival okuplja umjetnike, pedagoge i izvođače iz cijelog svijeta te potiče razvoj dječje mašte i kreativnosti.</p>
+      <ul class="feature-list"><li>200+ programa i događanja</li><li>30+ zemalja sudionica</li><li>Besplatni ulični programi svaki dan</li><li>Tradicija i međunarodni ugled od 1958.</li></ul>
+      <a href="program.html" class="btn btn-secondary">Pogledaj cijeli program →</a>
     </div>
-  </section>
-
-  <!-- ══ O FESTIVALU ═════════════════════════════ -->
-  <section class="about-section">
-    <div class="container">
-      <div class="about-grid">
-        <div class="about-visual">
-          <img src="img/about.jpg" alt="Djeca i izvođači na Međunarodnom dječjem festivalu Šibenik" />
-        </div>
-
-        <div class="about-content">
-          <div class="section-tag">O festivalu</div>
-          <h2>Tradicija, umjetnost i dječja radost</h2>
-          <p>
-            Međunarodni dječji festival u Šibeniku jedinstvena je kulturno-umjetnička
-            manifestacija posvećena djeci i njihovoj kreativnosti. Festival okuplja
-            umjetnike, pedagoge i izvođače iz cijelog svijeta.
-          </p>
-          <p>
-            Kroz raznolike programe potiče razvoj dječje mašte, izražavanja i
-            sudjelovanje u umjetnosti — na trgovima, ulicama, pozornicama i
-            kulturnim ustanovama diljem grade.
-          </p>
-
-          <ul class="feature-list">
-            <li>Više od 200 programa i događanja</li>
-            <li>Sudionici iz više od 30 zemalja svijeta</li>
-            <li>Programi za svu djecu — od najmanjih do tinejdžera</li>
-            <li>Besplatni ulični programi svaki dan</li>
-            <li>Dugogodišnja tradicija i međunarodni ugled</li>
-          </ul>
-
-          <a href="program.html" class="btn btn-secondary">Pogledaj cijeli program →</a>
-        </div>
-      </div>
+  </div></div></section>
+  <section><div class="container">
+    <div class="section-header"><div class="section-tag">Što nas čeka</div><h2>Programske kategorije</h2><p>Svaki dan festivala donosi raznolike sadržaje!</p></div>
+    <div class="cards-grid">
+      <div class="card"><div class="card-icon">🎭</div><div class="card-body"><h3>Kazališni program</h3><p>Predstave domaćih i međunarodnih trupa, adaptacije bajki i interaktivni teatar za djecu.</p></div></div>
+      <div class="card"><div class="card-icon">🎶</div><div class="card-body"><h3>Glazbeno-scenski program</h3><p>Koncerti dječjih zborova i glazbenih skupina iz cijelog svijeta na otvorenim pozornicama.</p></div></div>
+      <div class="card"><div class="card-icon">🎨</div><div class="card-body"><h3>Likovne radionice</h3><p>Kreativne radionice crtanja, slikanja i keramike pod vodstvom profesionalnih umjetnika.</p></div></div>
+      <div class="card"><div class="card-icon">🎬</div><div class="card-body"><h3>Filmski program</h3><p>Projekcije dječjih filmova, animacija i dokumentaraca uz rasprave i kreativne aktivnosti.</p></div></div>
+      <div class="card"><div class="card-icon">📚</div><div class="card-body"><h3>Literarni program</h3><p>Javna čitanja, sajam knjige, susreti s piscima i kreativno pisanje za mlade.</p></div></div>
+      <div class="card"><div class="card-icon">🏙️</div><div class="card-body"><h3>Trgovi i ulice</h3><p>Ulični izvođači, akrobati i plesači oživljavaju šibenski Stari grad — besplatno!</p></div></div>
+      <div class="card"><div class="card-icon">🧶</div><div class="card-body"><h3>Tradicijska kultura</h3><p>Radionice starih zanata, folklorna glazba i plesovi kao most prema kulturnoj baštini.</p></div></div>
+      <div class="card"><div class="card-icon">🌍</div><div class="card-body"><h3>Međunarodni sudionici</h3><p>Izvođači iz više od 30 zemalja donose glazbu, ples i tradiciju svojih kultura u Šibenik.</p></div></div>
     </div>
-  </section>
-
-  <!-- ══ PROGRAMSKE KATEGORIJE ═══════════════════ -->
-  <section>
-    <div class="container">
-      <div class="section-header">
-        <div class="section-tag">Što nas čeka</div>
-        <h2>Programske kategorije</h2>
-        <p>Svaki dan festivala donosi raznolike sadržaje — odaberi što te zanima!</p>
-      </div>
-
-      <div class="cards-grid">
-        <div class="card">
-          <div class="card-icon">🎭</div>
-          <div class="card-body">
-            <h3>Kazališni program</h3>
-            <p>Predstave domaćih i međunarodnih kazališnih trupa, adaptacije bajki i interaktivni teatar za djecu svih uzrasta.</p>
-          </div>
-        </div>
-
-        <div class="card">
-          <div class="card-icon">🎶</div>
-          <div class="card-body">
-            <h3>Glazbeno-scenski program</h3>
-            <p>Koncerti dječjih zborova, ansambala i glazbenih skupina iz cijelog svijeta na otvorenim pozornicama.</p>
-          </div>
-        </div>
-
-        <div class="card">
-          <div class="card-icon">🎨</div>
-          <div class="card-body">
-            <h3>Likovne radionice</h3>
-            <p>Kreativne radionice crtanja, slikanja, keramike i raznih tehnika pod vodstvom profesionalnih umjetnika.</p>
-          </div>
-        </div>
-
-        <div class="card">
-          <div class="card-icon">🎬</div>
-          <div class="card-body">
-            <h3>Filmski program</h3>
-            <p>Projekcije dječjih filmova, animacija i dokumentaraca iz različitih zemalja — uz rasprave i kreativne aktivnosti.</p>
-          </div>
-        </div>
-
-        <div class="card">
-          <div class="card-icon">📚</div>
-          <div class="card-body">
-            <h3>Literarni program</h3>
-            <p>Javna čitanja, sajam dječje knjige, susreti s piscima i kreativno pisanje za mlade književnike.</p>
-          </div>
-        </div>
-
-        <div class="card">
-          <div class="card-icon">🏙️</div>
-          <div class="card-body">
-            <h3>Trgovi i ulice</h3>
-            <p>Ulični izvođači, akrobati, klaunovi i plesači oživljavaju šibenski Stari grad — besplatno i za sve!</p>
-          </div>
-        </div>
-
-        <div class="card">
-          <div class="card-icon">🧶</div>
-          <div class="card-body">
-            <h3>Tradicijska kultura</h3>
-            <p>Radionice starih zanata, folklorna glazba i plesovi kao živući most prema kulturnoj baštini regije.</p>
-          </div>
-        </div>
-
-        <div class="card">
-          <div class="card-icon">🌍</div>
-          <div class="card-body">
-            <h3>Međunarodni sudionici</h3>
-            <p>Izvođači i grupe iz više od 30 zemalja donose glazbu, ples i tradiciju svojih kultura u Šibenik.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ══ FESTIVAL KALENDAR ════════════════════════ -->
-  <section class="calendar-section">
-    <div class="container">
-      <div class="section-header">
-        <div class="section-tag blue">Raspored</div>
-        <h2>Datumi festivala</h2>
-        <p>Festival se održava 15 dana — od 13. do 27. lipnja 2026.</p>
-      </div>
-
-      <div class="calendar-wrap">
-        <div id="festivalCalendar"></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ══ FUN FACTS ══════════════════════════ -->
-  <section class="funfacts-section">
-    <div class="container">
-      <div class="section-header">
-        <div class="section-tag gold">Zanimljivosti</div>
-        <h2>Jesi li znao ovo o festivalu?</h2>
-        <p>Sedam razloga zbog kojih je MDF Šibenik jedinstven u Europi</p>
-      </div>
-
-      <div class="funfacts-grid">
-        <div class="funfact-card reveal">
-          <span class="funfact-num">01</span>
-          <div class="funfact-icon">🏙️</div>
-          <h3>Cijeli grad je pozornica</h3>
-          <p>Tijekom trajanja festivala, cijeli Šibenik postaje jedna velika scena — od trgova i ulica do povijesnih tvrđava.</p>
-        </div>
-        <div class="funfact-card reveal">
-          <span class="funfact-num">02</span>
-          <div class="funfact-icon">🎞️</div>
-          <h3>200+ programa u 15 dana</h3>
-          <p>Svaki dan se odvija više paralelnih događanja: kazalište, glazba, radionice i ulični programi — istovremeno, na raznim lokacijama.</p>
-        </div>
-        <div class="funfact-card reveal">
-          <span class="funfact-num">03</span>
-          <div class="funfact-icon">🌍</div>
-          <h3>Međunarodni karakter</h3>
-          <p>Sudionici dolaze iz više od 30 zemalja Europe i svijeta, što festival čini jednim od najmeđunarodnijih dečjih festivala na kontinentu.</p>
-        </div>
-        <div class="funfact-card reveal">
-          <span class="funfact-num">04</span>
-          <div class="funfact-icon">🎨</div>
-          <h3>Djeca su sudionici, ne publika</h3>
-          <p>U mnogim programima djeca aktivno sudjeluju — glume, crtaju, sviraju i nastupaju zajedno s profesionalnim umjetnicima.</p>
-        </div>
-        <div class="funfact-card reveal">
-          <span class="funfact-num">05</span>
-          <div class="funfact-icon">🏰</div>
-          <h3>Lokacije su svjetska baština</h3>
-          <p>Program se odvija u i oko tvrđava, starih ulica i trgova Šibenika — grad koji je i sam upisan na UNESCO-vu listu.
-          </p>
-        </div>
-        <div class="funfact-card reveal">
-          <span class="funfact-num">06</span>
-          <div class="funfact-icon">⏳</div>
-          <h3>Više od 60 godina tradicije</h3>
-          <p>Jedan od najstarijih dječjih festivala u Europi — od 1958. godine svake godine bez prekida oživljava dječju kreativnost.</p>
-        </div>
-        <div class="funfact-card reveal">
-          <span class="funfact-num">07</span>
-          <div class="funfact-icon">📸</div>
-          <h3>Grad postaje „živa razglednica“</h3>
-          <p>Tijekom festivala Šibenik izgleda kao scenografija — pun boja, glazbe i umjetnosti na svakom uglu Staroga grada.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-  <!-- ══ GALERIJA ─────────────────────────────── -->
-  <section>
-    <div class="container">
-      <div class="section-header">
-        <div class="section-tag gold">Uspomene</div>
-        <h2>Galerija festivala</h2>
-        <p>Slike s prethodnih izdanja dječjeg festivala Šibenik</p>
-      </div>
-
-      <div class="gallery-grid">
-        <figure class="gallery-item" data-index="0" data-src="img/kazaliste.jpg">
-          <img src="img/kazaliste.jpg" alt="Kazališna predstava na Tvrđavi" loading="lazy" />
-          <figcaption>Kazališna predstava na Tvrđavi</figcaption>
-        </figure>
-        <figure class="gallery-item" data-index="1" data-src="img/glazba.jpg">
-          <img src="img/glazba.jpg" alt="Glazbeni nastup na Rivi" loading="lazy" />
-          <figcaption>Glazbeni nastup na Rivi</figcaption>
-        </figure>
-        <figure class="gallery-item" data-index="2" data-src="img/ulicni.jpg">
-          <img src="img/ulicni.jpg" alt="Ulični akrobati u Starom gradu" loading="lazy" />
-          <figcaption>Ulični akrobati u Starom gradu</figcaption>
-        </figure>
-        <figure class="gallery-item" data-index="3" data-src="img/radionice.jpg">
-          <img src="img/radionice.jpg" alt="Likovna radionica s djecom" loading="lazy" />
-          <figcaption>Likovna radionica s djecom</figcaption>
-        </figure>
-        <figure class="gallery-item" data-index="4" data-src="img/film.jpg">
-          <img src="img/film.jpg" alt="Filmski program pod zvijezdama" loading="lazy" />
-          <figcaption>Filmski program pod zvijezdama</figcaption>
-        </figure>
-        <figure class="gallery-item" data-index="5" data-src="img/festival.jpg">
-          <img src="img/festival.jpg" alt="Radosni trenuci festivala" loading="lazy" />
-          <figcaption>Radosni trenuci festivala</figcaption>
-        </figure>
-      </div>
-    </div>
-  </section>
-
-  <!-- ══ LOKACIJE ─────────────────────────────── -->
-  <section class="map-section">
-    <div class="container">
-      <div class="section-header">
-        <div class="section-tag green">Lokacije</div>
-        <h2>Gdje se odvija festival?</h2>
-        <p>Događanja su raspoređena po najljepšim šibenskim lokacijama</p>
-      </div>
-
-      <div id="festival-map" role="region" aria-label="Karta lokacija festivala"></div>
-
-      <!-- Legenda lokacija ──────────────────────── -->
-      <div class="map-legend">
-        <div class="map-legend-item">
-          <span class="legend-pin" style="background:#c0392b">1</span>
-          <div>
-            <strong>Tvrđava sv. Mihovila</strong>
-            <small>Kazalište · Otvaranje · Finale</small>
-          </div>
-        </div>
-        <div class="map-legend-item">
-          <span class="legend-pin" style="background:#1565c0">2</span>
-          <div>
-            <strong>Trg Republike Hrvatske</strong>
-            <small>Ulični program · Svečani događaji</small>
-          </div>
-        </div>
-        <div class="map-legend-item">
-          <span class="legend-pin" style="background:#2e7d32">3</span>
-          <div>
-            <strong>Gradska knjižnica</strong>
-            <small>Književnost · Sajam knjige</small>
-          </div>
-        </div>
-        <div class="map-legend-item">
-          <span class="legend-pin" style="background:#6a1b9a">4</span>
-          <div>
-            <strong>Kazalište Šibenik</strong>
-            <small>Glazba · Ples · Večernji program</small>
-          </div>
-        </div>
-        <div class="map-legend-item">
-          <span class="legend-pin" style="background:#e65100">5</span>
-          <div>
-            <strong>Ulice Starog grada</strong>
-            <small>Ulični izvođači · Parada</small>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-  <!-- ══ CTA ══════════════════════════════════════ -->
-  <section class="cta-section">
-    <div class="container">
-      <h2>Rezerviraj svoje mjesto već danas!</h2>
-      <p>
-        Prijave su otvorene za izvođače, izlagače, medije i posjetitelje.
-        Ne propusti 66. izdanje jedinstvenog festivala.
-      </p>
-      <div class="hero-buttons">
-        <a href="prijava.html" class="btn btn-primary">✍️ Prijavi se sada</a>
-        <a href="program.html" class="btn btn-outline">📅 Pogledaj program</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ══ FOOTER ════════════════════════════════════ -->
-  <footer>
-    <div class="footer-inner">
-      <div class="footer-grid">
-        <div class="footer-col">
-          <span class="footer-brand">🎭 MDF Šibenik 2026</span>
-          <p>66. Međunarodni dječji festival Šibenik — kulturno-umjetnička manifestacija posvećena djeci i kreativnosti od 1958. godine.</p>
-          <div class="footer-socials">
-            <a href="#" class="social-btn" aria-label="Facebook">📘</a>
-            <a href="#" class="social-btn" aria-label="Instagram">📷</a>
-            <a href="#" class="social-btn" aria-label="YouTube">▶️</a>
-          </div>
-        </div>
-
-        <div class="footer-col">
-          <h4>Brze veze</h4>
-          <ul>
-            <li><a href="index.html">Naslovnica</a></li>
-            <li><a href="program.html">Program festivala</a></li>
-            <li><a href="izvaci.html">Izvođači</a></li>
-            <li><a href="prijava.html">Prijava / akreditacija</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h4>Kontakt</h4>
-          <ul>
-            <li><a href="mailto:info@mdf.hr">info@mdf.hr</a></li>
-            <li><a href="tel:+38501234567">+385 01 234 567</a></li>
-            <li>Trg Pavla Šubića I., Šibenik</li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h4>Korisno</h4>
-          <ul>
-            <li><a href="#">Medijski kutak</a></li>
-            <li><a href="#">Arhiv festivala</a></li>
-            <li><a href="#">Dostupnost</a></li>
-            <li><a href="#">Privatnost</a></li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <p>© 2026 Međunarodni dječji festival Šibenik. Sva prava pridržana.</p>
-        <p style="margin-top:.4rem; font-size:.8rem; opacity:.7;">Izrađeno za potrebe kolegija <em>Web tehnologije i analitika</em>, UNIZD 2025./2026.</p>
-      </div>
-    </div>
-  </footer>
-
-  <!-- ══ LIGHTBOX ════════════════════════════════ -->
-  <div id="lightbox" role="dialog" aria-modal="true" aria-label="Pregled fotografije" hidden>
-    <div class="lb-overlay"></div>
-    <div class="lb-content">
-      <button class="lb-close" aria-label="Zatvori">&times;</button>
-      <button class="lb-prev"  aria-label="Prethodna fotografija">&#8249;</button>
-      <button class="lb-next"  aria-label="Sljedeća fotografija">&#8250;</button>
-      <figure class="lb-figure">
-        <img class="lb-img" src="" alt="" />
-        <figcaption class="lb-caption"></figcaption>
-      </figure>
-      <div class="lb-counter" aria-live="polite"></div>
-    </div>
-  </div>
-
-  <!-- Leaflet JS (OpenStreetMap — besplatno, bez API ključa) -->
+  </div></section>
+  <section class="calendar-section"><div class="container"><div class="section-header"><div class="section-tag blue">Raspored</div><h2>Datumi festivala</h2><p>Festival traje 15 dana — 13. do 27. lipnja 2026.</p></div><div class="calendar-wrap"><div id="festivalCalendar"></div></div></div></section>
+  <section class="map-section"><div class="container">
+    <div class="section-header"><div class="section-tag green">Lokacije</div><h2>Gdje se odvija festival?</h2><p>Događanja su raspoređena po najljepšim šibenskim lokacijama</p></div>
+    <div id="festival-map" role="region" aria-label="Karta lokacija festivala"></div>
+    <div class="map-legend"><div class="map-legend-item"><span class="legend-pin" style="background:#c0392b">1</span><div><strong>Tvrđava sv. Mihovila</strong><small>Kazalište · Otvaranje · Finale</small></div></div><div class="map-legend-item"><span class="legend-pin" style="background:#1565c0">2</span><div><strong>Trg Republike Hrvatske</strong><small>Ulični program · Svečani događaji</small></div></div><div class="map-legend-item"><span class="legend-pin" style="background:#2e7d32">3</span><div><strong>Gradska knjižnica</strong><small>Književnost · Sajam knjige</small></div></div><div class="map-legend-item"><span class="legend-pin" style="background:#6a1b9a">4</span><div><strong>Kazalište Šibenik</strong><small>Glazba · Ples · Večernji program</small></div></div><div class="map-legend-item"><span class="legend-pin" style="background:#e65100">5</span><div><strong>Ulice Staroga grada</strong><small>Ulični izvođači · Parada</small></div></div></div>
+  </div></section>
+  <section class="cta-section"><div class="container"><h2>Rezerviraj svoje mjesto već danas!</h2><p>Prijave su otvorene za izvođače, izlagače, medije i posjetitelje. Ne propusti 66. izdanje jedinstvenog festivala.</p><div class="hero-buttons"><a href="prijava.html" class="btn btn-primary">✍️ Prijavi se sada</a><a href="program.html" class="btn btn-outline">📅 Pogledaj program</a></div></div></section>
+  <footer><div class="footer-inner"><div class="footer-grid">
+    <div class="footer-col"><span class="footer-brand">🎭 MDF Šibenik 2026</span><p>66. Međunarodni dječji festival Šibenik — kulturno-umjetnička manifestacija od 1958. godine.</p><div class="footer-socials"><a href="#" class="social-btn" aria-label="Facebook">📘</a><a href="#" class="social-btn" aria-label="Instagram">📷</a><a href="#" class="social-btn" aria-label="YouTube">▶️</a></div></div>
+    <div class="footer-col"><h4>Brze veze</h4><ul><li><a href="index.html">Naslovnica</a></li><li><a href="program.html">Program festivala</a></li><li><a href="izvaci.html">Izvođači</a></li><li><a href="prijava.html">Prijava / akreditacija</a></li></ul></div>
+    <div class="footer-col"><h4>Kontakt</h4><ul><li><a href="mailto:info@mdf.hr">info@mdf.hr</a></li><li><a href="tel:+38501234567">+385 01 234 567</a></li><li>Trg Pavla Šubića I., Šibenik</li></ul></div>
+    <div class="footer-col"><h4>Korisno</h4><ul><li><a href="#">Medijski kutak</a></li><li><a href="#">Arhiv festivala</a></li><li><a href="#">Dostupnost</a></li><li><a href="#">Privatnost</a></li></ul></div>
+  </div><div class="footer-bottom"><p>© 2026 Međunarodni dječji festival Šibenik. Sva prava pridržana.</p><p style="margin-top:.4rem;font-size:.8rem;opacity:.7;">Izrađeno za potrebe kolegija <em>Web tehnologije i analitika</em>, UNIZD 2025./2026.</p></div></div></footer>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="js/main.js"></script>
 </body>

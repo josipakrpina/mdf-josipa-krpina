@@ -1,326 +1,47 @@
 ﻿<!DOCTYPE html>
 <html lang="hr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
   <title>Izvođači — 66. MDF Šibenik 2026</title>
-  <link rel="stylesheet" href="css/style.css" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
-  <!-- Anti-flicker: primijeni temu prije prvog crteža -->
-  <script>!function(){var t=localStorage.getItem('mdf-theme');t&&document.documentElement.setAttribute('data-theme',t)}();</script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-X8BQEKJ3CM"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-X8BQEKJ3CM');</script>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 </head>
 <body>
-
-  <!-- ══ NAVIGACIJA ══════════════════════════════ -->
   <nav class="navbar" role="navigation" aria-label="Glavna navigacija">
-    <a href="index.html" class="nav-brand">
-      🎭 MDF Šibenik
-      <span>2026</span>
-    </a>
-
-    <button class="nav-toggle" aria-label="Otvori izbornik" aria-expanded="false">
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
-
-    <ul class="nav-links">
-      <li><a href="index.html">Naslovnica</a></li>
-      <li><a href="program.html">Program</a></li>
-      <li><a href="izvaci.html">Izvođači</a></li>
-      <li><a href="prijava.html">Prijava</a></li>
-    </ul>
-
-    <button class="dark-toggle" aria-label="Uključi tamnu temu">
-      <span class="toggle-icon">🌙</span>
-      <span class="toggle-label">Tamno</span>
-    </button>
+    <a href="index.html" class="nav-brand">🎭 MDF Šibenik <span>2026</span></a>
+    <button class="nav-toggle" aria-label="Otvori izbornik" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul class="nav-links"><li><a href="index.html">Naslovnica</a></li><li><a href="program.html">Program</a></li><li><a href="izvaci.html">Izvođači</a></li><li><a href="prijava.html">Prijava</a></li></ul>
   </nav>
-
-  <!-- ══ PAGE HEADER ══════════════════════════════ -->
   <header class="page-header" role="banner">
-    <div class="breadcrumb">
-      <a href="index.html">Naslovnica</a>
-      <span>›</span> Izvođači i sudionici
-    </div>
-    <h1>🎭 Izvođači i sudionici</h1>
-    <p>Upoznajte sudionike 66. Međunarodnog dječjeg festivala Šibenik</p>
+    <div class="breadcrumb"><a href="index.html">Naslovnica</a> <span>›</span> Izvođači i sudionici</div>
+    <h1>🎭 Izvođači i sudionici</h1><p>Upoznajte sudionike 66. Međunarodnog dječjeg festivala Šibenik</p>
   </header>
-
-  <!-- ══ UVOD ═════════════════════════════════════ -->
-  <section style="background:#fff; padding: 3rem 0 0;">
-    <div class="container">
-      <div class="section-header">
-        <div class="section-tag">Tko nastupa</div>
-        <h2>Izvođači festivala 2026.</h2>
-        <p>
-          Na 66. MDF-u okupljamo kazališne trupe, glazbenike, voditelje radionica
-          i lokalne sudionike iz cijelog svijeta. Kliknite „Prikaži više" za detalje.
-        </p>
-      </div>
+  <section style="background:#fff;padding:3rem 0 0;"><div class="container"><div class="section-header"><div class="section-tag">Tko nastupa</div><h2>Izvođači festivala 2026.</h2><p>Na 66. MDF-u okupljamo kazališne trupe, glazbenike, voditelje radionica i lokalne sudionike iz cijelog svijeta. Kliknite „Prikaži više" za detalje.</p></div></div></section>
+  <section class="performers-section"><div class="container"><div class="performers-grid">
+    <article class="performer-card"><div class="performer-header"><div class="performer-icon">🎭</div><h3>Kazališne skupine</h3><span class="performer-type">Kazalište za djecu</span></div><div class="performer-body"><p>Međunarodne i domaće kazališne trupe koje izvode predstave namijenjene djeci svih uzrasta.</p><div class="performer-details" id="details-1"><ul><li>Adaptacije klasičnih bajki i modernih priča</li><li>Interaktivne predstave s uključivanjem publike</li><li>Edukativni sadržaji uz svaku produkciju</li><li>Izvođači iz Italije, Češke, Španjolske i Hrvatske</li><li>Nastup na Tvrđavi sv. Mihovila i u Kazalištu Šibenik</li></ul></div><button class="toggle-btn" data-target="details-1" aria-expanded="false">▼ Prikaži više</button></div></article>
+    <article class="performer-card"><div class="performer-header"><div class="performer-icon">🎶</div><h3>Glazbeni izvođači</h3><span class="performer-type">Glazba i zborovi</span></div><div class="performer-body"><p>Dječji zborovi, ansambli i glazbene grupe iz više od 15 zemalja — klasična, tradicijska i suvremena glazba.</p><div class="performer-details" id="details-2"><ul><li>Koncerti na otvorenim pozornicama diljem Šibenika</li><li>Sudionici iz Europe, Amerike i Azije</li><li>Raznovrsni glazbeni stilovi — od folklora do jazza</li><li>Završni zajednički nastup svih zborova (27.6.)</li><li>Glazbene radionice za djecu s izvođačima</li></ul></div><button class="toggle-btn" data-target="details-2" aria-expanded="false">▼ Prikaži više</button></div></article>
+    <article class="performer-card"><div class="performer-header"><div class="performer-icon">🎨</div><h3>Voditelji radionica</h3><span class="performer-type">Umjetnici i edukatori</span></div><div class="performer-body"><p>Iskusni umjetnici i pedagozi koji vode kreativne radionice — od likovnih tehnika do keramike, grafike i multimedije.</p><div class="performer-details" id="details-3"><ul><li>Likovne radionice za djecu od 4 do 18 godina</li><li>Kreativne radionice papirnatih lutki i maski</li><li>Tradicijski zanati — lončarstvo, tkanje, drvorezbarenje</li><li>Filmska radionica i multimedijalni sadržaji</li><li>Rad s djecom svih uzrasta i mogućnosti</li></ul></div><button class="toggle-btn" data-target="details-3" aria-expanded="false">▼ Prikaži više</button></div></article>
+    <article class="performer-card"><div class="performer-header"><div class="performer-icon">🤹</div><h3>Ulični izvođači</h3><span class="performer-type">Ulični program</span></div><div class="performer-body"><p>Akrobati, klaunovi, žongleri i plesači koji svakodnevno oživljavaju šibenski Stari grad — besplatno za sve.</p><div class="performer-details" id="details-4"><ul><li>Nastup svaki festival dan od 16:00 do 21:00</li><li>Interakcija s djecom i publikom na trgu</li><li>Klaunska trupa iz Italije — specijalni nastup 18.6.</li><li>Akrobatska skupina iz Francuske</li><li>Mađioničari i zabavljači za najmlađu djecu</li></ul></div><button class="toggle-btn" data-target="details-4" aria-expanded="false">▼ Prikaži više</button></div></article>
+    <article class="performer-card"><div class="performer-header"><div class="performer-icon">🎬</div><h3>Filmski program</h3><span class="performer-type">Film i animacija</span></div><div class="performer-body"><p>Selektori, redatelji i pedagozi koji curate međunarodni program dječjih filmova, dokumentaraca i animacija.</p><div class="performer-details" id="details-5"><ul><li>Projekcije animiranih filmova za predškolce</li><li>Dokumentarni filmovi o djeci diljem svijeta</li><li>Filmske radionice za djecu 8–15 godina</li><li>Susret s redateljem — razgovor nakon projekcije</li><li>Program Kino Šibenik i projekcije na otvorenom</li></ul></div><button class="toggle-btn" data-target="details-5" aria-expanded="false">▼ Prikaži više</button></div></article>
+    <article class="performer-card"><div class="performer-header"><div class="performer-icon">🏙️</div><h3>Lokalna zajednica</h3><span class="performer-type">Šibenski sudionici</span></div><div class="performer-body"><p>Šibenski građani, škole i udruge aktivno sudjeluju u festivalu kroz čitanje, volontiranje i suradnju s gostima.</p><div class="performer-details" id="details-6"><ul><li>Projekt „Čitaju nam važni Šibenčani" — cijeli festival</li><li>Učenici šibenskih škola u zajedničkim nastupima</li><li>Lokalne udruge u organizaciji tradicijskog programa</li><li>Volonterski tim od 80+ mladih Šibenčana</li><li>Interakcija lokalnih i međunarodnih sudionika</li></ul></div><button class="toggle-btn" data-target="details-6" aria-expanded="false">▼ Prikaži više</button></div></article>
+  </div></div></section>
+  <section style="background:#fff;"><div class="container">
+    <div class="section-header"><div class="section-tag blue">Highlight</div><h2>Istaknuti nastupi</h2><p>Ne propusti ove posebne trenutke 66. MDF-a</p></div>
+    <div class="cards-grid">
+      <div class="card"><div class="card-icon">⭐</div><div class="card-body"><h3>Otvaranje festivala</h3><p>13. lipnja · 17:00 · Trg Republike — svečano otvaranje 66. MDF-a uz ulični program i ceremoniju.</p></div></div>
+      <div class="card"><div class="card-icon">🪆</div><div class="card-body"><h3>International Puppet Theatre</h3><p>25. lipnja · 19:30 · Tvrđava sv. Mihovila — kazalište lutaka iz Češke, Španjolske i Japana.</p></div></div>
+      <div class="card"><div class="card-icon">🎆</div><div class="card-body"><h3>Završni spektakl</h3><p>27. lipnja · 21:00 · Tvrđava Barone — svi sudionici na jednoj pozornici, glazba, ples i vatromet.</p></div></div>
     </div>
-  </section>
-
-  <!-- ══ IZVOĐAČI ══════════════════════════════════ -->
-  <section class="performers-section">
-    <div class="container">
-      <div class="performers-grid">
-
-        <!-- 1. Kazališne skupine -->
-        <article class="performer-card">
-          <div class="performer-header">
-            <div class="performer-icon">🎭</div>
-            <h3>Kazališne skupine</h3>
-            <span class="performer-type">Kazalište za djecu</span>
-          </div>
-          <div class="performer-body">
-            <p>
-              Međunarodne i domaće kazališne trupe koje izvode predstave
-              namijenjene djeci svih uzrasta — od predškolske dobi do tinejdžera.
-            </p>
-            <div class="performer-details" id="details-1">
-              <ul>
-                <li>Adaptacije klasičnih bajki i modernih priča</li>
-                <li>Interaktivne predstave s uključivanjem publike</li>
-                <li>Edukativni sadržaji uz svaku produkciju</li>
-                <li>Izvođači iz Italije, Češke, Španjolske i Hrvatske</li>
-                <li>Nastup na Tvrđavi sv. Mihovila i u Kazalištu Šibenik</li>
-              </ul>
-            </div>
-            <button class="toggle-btn" data-target="details-1" aria-expanded="false">
-              ▼ Prikaži više
-            </button>
-          </div>
-        </article>
-
-        <!-- 2. Glazbeni izvođači -->
-        <article class="performer-card">
-          <div class="performer-header">
-            <div class="performer-icon">🎶</div>
-            <h3>Glazbeni izvođači</h3>
-            <span class="performer-type">Glazba i zborovi</span>
-          </div>
-          <div class="performer-body">
-            <p>
-              Dječji zborovi, ansambli i glazbene grupe iz više od 15 zemalja —
-              klasična, tradicijska i suvremena glazba za mlade slušatelje.
-            </p>
-            <div class="performer-details" id="details-2">
-              <ul>
-                <li>Koncerti na otvorenim pozornicama diljem Šibenika</li>
-                <li>Sudionici iz Europe, Amerike i Azije</li>
-                <li>Raznovrsni glazbeni stilovi — od folklora do jazza</li>
-                <li>Završni zajednički nastup svih zborova (27.6.)</li>
-                <li>Glazbene radionice za djecu s izvođačima</li>
-              </ul>
-            </div>
-            <button class="toggle-btn" data-target="details-2" aria-expanded="false">
-              ▼ Prikaži više
-            </button>
-          </div>
-        </article>
-
-        <!-- 3. Voditelji radionica -->
-        <article class="performer-card">
-          <div class="performer-header">
-            <div class="performer-icon">🎨</div>
-            <h3>Voditelji radionica</h3>
-            <span class="performer-type">Umjetnici i edukatori</span>
-          </div>
-          <div class="performer-body">
-            <p>
-              Iskusni umjetnici i pedagozi koji vode kreativne radionice
-              — od likovnih tehnika do keramike, grafike i multimedije.
-            </p>
-            <div class="performer-details" id="details-3">
-              <ul>
-                <li>Likovne radionice za djecu od 4 do 18 godina</li>
-                <li>Kreativne radionice papirnatih lutki i maski</li>
-                <li>Tradicijski zanati — lončarstvo, tkanje, drvorezbarenje</li>
-                <li>Filmska radionica i multimedijalni sadržaji</li>
-                <li>Rad s djecom svih uzrasta i mogućnosti</li>
-              </ul>
-            </div>
-            <button class="toggle-btn" data-target="details-3" aria-expanded="false">
-              ▼ Prikaži više
-            </button>
-          </div>
-        </article>
-
-        <!-- 4. Ulični izvođači -->
-        <article class="performer-card">
-          <div class="performer-header">
-            <div class="performer-icon">🤹</div>
-            <h3>Ulični izvođači</h3>
-            <span class="performer-type">Ulični program</span>
-          </div>
-          <div class="performer-body">
-            <p>
-              Akrobati, klaunovi, žongleri i plesači koji svakodnevno
-              oživljavaju šibenski Stari grad — besplatno, za sve prolaznice.
-            </p>
-            <div class="performer-details" id="details-4">
-              <ul>
-                <li>Nastup svaki festival dan od 16:00 do 21:00</li>
-                <li>Interakcija s djecom i puhlibkom na trgu</li>
-                <li>Klaunska trupa iz Italije — specijalni nastup 18.6.</li>
-                <li>Akrobatska skupina iz Francuske</li>
-                <li>Mađioničari i zabavljači za najmlađu djecu</li>
-              </ul>
-            </div>
-            <button class="toggle-btn" data-target="details-4" aria-expanded="false">
-              ▼ Prikaži više
-            </button>
-          </div>
-        </article>
-
-        <!-- 5. Filmski program -->
-        <article class="performer-card">
-          <div class="performer-header">
-            <div class="performer-icon">🎬</div>
-            <h3>Filmski program</h3>
-            <span class="performer-type">Film i animacija</span>
-          </div>
-          <div class="performer-body">
-            <p>
-              Selektori, redatelji i pedagozi koji curate međunarodni program
-              dječjih filmova, dokumentaraca i animacija s diskusijama.
-            </p>
-            <div class="performer-details" id="details-5">
-              <ul>
-                <li>Projekcije animiranih filmova za predškolce</li>
-                <li>Dokumentarni filmovi o djeci diljem svijeta</li>
-                <li>Filmske radionice za djecu 8–15 godina</li>
-                <li>Susret s redateljem — razgovor nakon projekcije</li>
-                <li>Program Kino Šibenik i projekcije na otvorenom</li>
-              </ul>
-            </div>
-            <button class="toggle-btn" data-target="details-5" aria-expanded="false">
-              ▼ Prikaži više
-            </button>
-          </div>
-        </article>
-
-        <!-- 6. Lokalna zajednica -->
-        <article class="performer-card">
-          <div class="performer-header">
-            <div class="performer-icon">🏙️</div>
-            <h3>Lokalna zajednica</h3>
-            <span class="performer-type">Šibenski sudionici</span>
-          </div>
-          <div class="performer-body">
-            <p>
-              Šibenski građani, škole i udruge aktivno sudjeluju u festivalu
-              kroz čitanje, volontiranje i suradnju s međunarodnim gostima.
-            </p>
-            <div class="performer-details" id="details-6">
-              <ul>
-                <li>Projekt „Čitaju nam važni Šibenčani" — cijeli festival</li>
-                <li>Učenici šibenskih škola u zajedničkim nastupima</li>
-                <li>Lokalne udruge u organizaciji tradicijskog programa</li>
-                <li>Volonterski tim od 80+ mladih Šibenčana</li>
-                <li>Interakcija lokalnih i međunarodnih sudionika</li>
-              </ul>
-            </div>
-            <button class="toggle-btn" data-target="details-6" aria-expanded="false">
-              ▼ Prikaži više
-            </button>
-          </div>
-        </article>
-
-      </div><!-- /performers-grid -->
-    </div>
-  </section>
-
-  <!-- ══ ISTAKNUTI NASTUPI ═════════════════════════ -->
-  <section style="background: #fff;">
-    <div class="container">
-      <div class="section-header">
-        <div class="section-tag blue">Highlight</div>
-        <h2>Istaknuti nastupi</h2>
-        <p>Ne propusti ove posebne trenutke 66. MDF-a</p>
-      </div>
-
-      <div class="cards-grid">
-        <div class="card">
-          <div class="card-icon">⭐</div>
-          <div class="card-body">
-            <h3>Otvaranje festivala</h3>
-            <p>13. lipnja · 17:00 · Trg Republike<br>Svečano otvaranje 66. MDF-a uz ulični program i ceremoniju.</p>
-          </div>
-        </div>
-        <div class="card">
-          <div class="card-icon">🪆</div>
-          <div class="card-body">
-            <h3>International Puppet Theatre</h3>
-            <p>25. lipnja · 19:30 · Tvrđava sv. Mihovila<br>Kazalište lutaka iz Češke, Španjolske i Japana.</p>
-          </div>
-        </div>
-        <div class="card">
-          <div class="card-icon">🎆</div>
-          <div class="card-body">
-            <h3>Završni spektakl</h3>
-            <p>27. lipnja · 21:00 · Tvrđava Barone<br>Svi sudionici na jednoj pozornici — glazba, ples, vatromet.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ══ CTA ══════════════════════════════════════ -->
-  <section class="cta-section">
-    <div class="container">
-      <h2>Postani dio festivala!</h2>
-      <p>Prijave za izvođače, voditelje radionica i volontere su otvorene.</p>
-      <div class="hero-buttons">
-        <a href="prijava.html" class="btn btn-primary">✍️ Prijavi se</a>
-        <a href="program.html" class="btn btn-outline">📅 Raspored</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ══ FOOTER ════════════════════════════════════ -->
-  <footer>
-    <div class="footer-inner">
-      <div class="footer-grid">
-        <div class="footer-col">
-          <span class="footer-brand">🎭 MDF Šibenik 2026</span>
-          <p>66. Međunarodni dječji festival Šibenik — kulturno-umjetnička manifestacija posvećena djeci i kreativnosti od 1958. godine.</p>
-        </div>
-        <div class="footer-col">
-          <h4>Brze veze</h4>
-          <ul>
-            <li><a href="index.html">Naslovnica</a></li>
-            <li><a href="program.html">Program festivala</a></li>
-            <li><a href="izvaci.html">Izvođači</a></li>
-            <li><a href="prijava.html">Prijava / akreditacija</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>Kontakt</h4>
-          <ul>
-            <li><a href="mailto:info@mdf.hr">info@mdf.hr</a></li>
-            <li><a href="tel:+38501234567">+385 01 234 567</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>Pratite nas</h4>
-          <ul>
-            <li><a href="#">Facebook</a></li>
-            <li><a href="#">Instagram</a></li>
-            <li><a href="#">YouTube</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <p>© 2026 Međunarodni dječji festival Šibenik. Sva prava pridržana.</p>
-        <p style="margin-top:.4rem; font-size:.8rem; opacity:.7;">Izrađeno za potrebe kolegija <em>Web tehnologije i analitika</em>, UNIZD 2025./2026.</p>
-      </div>
-    </div>
-  </footer>
-
+  </div></section>
+  <section class="cta-section"><div class="container"><h2>Postani dio festivala!</h2><p>Prijave za izvođače, voditelje radionica i volontere su otvorene.</p><div class="hero-buttons"><a href="prijava.html" class="btn btn-primary">✍️ Prijavi se</a><a href="program.html" class="btn btn-outline">📅 Raspored</a></div></div></section>
+  <footer><div class="footer-inner"><div class="footer-grid">
+    <div class="footer-col"><span class="footer-brand">🎭 MDF Šibenik 2026</span><p>66. Međunarodni dječji festival Šibenik — kulturno-umjetnička manifestacija od 1958. godine.</p></div>
+    <div class="footer-col"><h4>Brze veze</h4><ul><li><a href="index.html">Naslovnica</a></li><li><a href="program.html">Program festivala</a></li><li><a href="izvaci.html">Izvođači</a></li><li><a href="prijava.html">Prijava / akreditacija</a></li></ul></div>
+    <div class="footer-col"><h4>Kontakt</h4><ul><li><a href="mailto:info@mdf.hr">info@mdf.hr</a></li><li><a href="tel:+38501234567">+385 01 234 567</a></li></ul></div>
+    <div class="footer-col"><h4>Pratite nas</h4><ul><li><a href="#">Facebook</a></li><li><a href="#">Instagram</a></li><li><a href="#">YouTube</a></li></ul></div>
+  </div><div class="footer-bottom"><p>© 2026 Međunarodni dječji festival Šibenik. Sva prava pridržana.</p><p style="margin-top:.4rem;font-size:.8rem;opacity:.7;">Izrađeno za potrebe kolegija <em>Web tehnologije i analitika</em>, UNIZD 2025./2026.</p></div></div></footer>
   <script src="js/main.js"></script>
 </body>
 </html>
